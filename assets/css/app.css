@@ -1,0 +1,16 @@
+/* 선택 커스텀: 인풋 스핀 제거, 포커스, 배지/버튼 프리셋 등 */
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+input[type=number] { -moz-appearance: textfield; }
+
+a { text-underline-offset: 2px; }
+a:hover { text-decoration: underline; }
+
+.btn { @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-semibold; }
+.btn-primary { @apply bg-indigo-600 text-white hover:bg-indigo-700; }
+.btn-soft { @apply bg-gray-100 hover:bg-gray-200; }
+
+.badge { @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs; }
+.badge-gray { @apply bg-gray-100 text-gray-700; }
+.badge-success { @apply bg-emerald-100 text-emerald-700; }
+.badge-danger { @apply bg-rose-100 text-rose-700; }

@@ -1,0 +1,8 @@
+[2025-11-04 09:45:04] cart_add: user | 4
+[2025-11-04 09:45:04] cart_add: raw | {"show_id":3,"schedule_id":6,"items":[{"tier_key":"vip","qty":1}]}
+[2025-11-04 09:45:04] cart_add: parsed | {"show_id":3,"schedule_id":6,"items":[{"tier_key":"vip","qty":1}]}
+[2025-11-04 09:45:04] cart_add: normItems | [{"tier_key":"vip","qty":1}]
+[2025-11-04 09:45:04] cart_add: schedule | {"show_id":3,"schedule_id":6}
+[2025-11-04 09:45:04] cart_add: stock_check | {"tier":"vip","capacity":3,"sold":0,"remain":3,"existing_in_cart":0,"adding":1,"need_total":1}
+[2025-11-04 09:45:04] cart_add: linePlans | [{"seat_tier_id":"vip","qty":1,"unit_price":80000}]
+[2025-11-04 09:45:04] cart_add: committed | {"cart_count":1}

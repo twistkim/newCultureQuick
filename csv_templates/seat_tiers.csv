@@ -1,0 +1,4 @@
+tier_key,tier_name,price,sort_order,is_active
+vip,VIP,80000,1,1
+r,R석,60000,2,1
+s,S석,40000,3,1
